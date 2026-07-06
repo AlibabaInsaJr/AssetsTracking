@@ -1,0 +1,109 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.4)
+
+2025-12-08T12:42:58.186+02:00  INFO 2920 --- [demo] [           main] com.example.demo.DemoApplication         : Starting DemoApplication v0.0.1-SNAPSHOT using Java 21.0.8 with PID 2920 (C:\Users\Alibaba\Desktop\Sistema Gestao de Activos\backend\target\demo-0.0.1-SNAPSHOT.jar started by Alibaba in C:\Users\Alibaba\Desktop\Sistema Gestao de Activos\backend\target)
+2025-12-08T12:42:58.203+02:00  INFO 2920 --- [demo] [           main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-12-08T12:43:02.876+02:00  INFO 2920 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-08T12:43:03.247+02:00  INFO 2920 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 330 ms. Found 19 JPA repository interfaces.
+2025-12-08T12:43:07.287+02:00  INFO 2920 --- [demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-08T12:43:07.348+02:00  INFO 2920 --- [demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-08T12:43:07.349+02:00  INFO 2920 --- [demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-12-08T12:43:07.503+02:00  INFO 2920 --- [demo] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-08T12:43:07.507+02:00  INFO 2920 --- [demo] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 9049 ms
+2025-12-08T12:43:08.277+02:00  INFO 2920 --- [demo] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-08T12:43:08.583+02:00  INFO 2920 --- [demo] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2025-12-08T12:43:08.763+02:00  INFO 2920 --- [demo] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-08T12:43:10.185+02:00  INFO 2920 --- [demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-08T12:43:10.308+02:00  INFO 2920 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-08T12:43:11.383+02:00  INFO 2920 --- [demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@349f3ff7
+2025-12-08T12:43:11.390+02:00  INFO 2920 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-08T12:43:11.515+02:00  WARN 2920 --- [demo] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-08T12:43:11.583+02:00  INFO 2920 --- [demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.6
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-08T12:43:15.331+02:00  INFO 2920 --- [demo] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-08T12:43:18.074+02:00  INFO 2920 --- [demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-08T12:43:20.023+02:00 DEBUG 2920 --- [demo] [           main] c.e.d.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2025-12-08T12:43:20.778+02:00  INFO 2920 --- [demo] [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-12-08T12:43:20.780+02:00  WARN 2920 --- [demo] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-12-08T12:43:21.113+02:00  INFO 2920 --- [demo] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-08T12:43:21.712+02:00  WARN 2920 --- [demo] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-08T12:43:22.828+02:00 DEBUG 2920 --- [demo] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2025-12-08T12:43:23.670+02:00  INFO 2920 --- [demo] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-08T12:43:23.700+02:00  INFO 2920 --- [demo] [           main] com.example.demo.DemoApplication         : Started DemoApplication in 27.869 seconds (process running for 29.965)
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+?? Usuário ADMIN já existe: GSIadmin
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+?? Usuário USER já existe: user
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0
+? Usuário: GSIadmin | Role: ADMIN | Authorities: [ROLE_ADMIN]
+? Usuário: user | Role: USER | Authorities: [ROLE_USER]
+? Usuário: GSIadmin2 | Role: ADMIN | Authorities: [ROLE_ADMIN]
+2025-12-08T12:43:36.520+02:00  INFO 2920 --- [demo] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-08T12:43:36.521+02:00  INFO 2920 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-08T12:43:36.523+02:00  INFO 2920 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-08T12:43:36.564+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /
+2025-12-08T12:43:36.578+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] c.e.d.security.JwtAuthenticationFilter   : JWT Token: Not present
+2025-12-08T12:43:36.580+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] c.e.d.security.JwtAuthenticationFilter   : Request URI: GET /
+2025-12-08T12:43:36.580+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] c.e.d.security.JwtAuthenticationFilter   : JWT validation failed or token not present
+2025-12-08T12:43:36.585+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-12-08T12:43:36.617+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2025-12-08T12:43:36.618+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-12-08T14:17:02.942+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2025-12-08T14:17:03.456+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2025-12-08T14:17:03.494+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] c.e.d.security.JwtAuthenticationFilter   : JWT Token: Not present
+2025-12-08T14:17:03.499+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] c.e.d.security.JwtAuthenticationFilter   : Request URI: POST /api/auth/login
+2025-12-08T14:17:03.503+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] c.e.d.security.JwtAuthenticationFilter   : JWT validation failed or token not present
+2025-12-08T14:17:03.506+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2025-12-08T14:17:03.537+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T14:17:05.393+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-3] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T14:17:08.691+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2025-12-08T14:17:08.706+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2025-12-08T14:17:08.725+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] c.e.d.security.JwtAuthenticationFilter   : JWT Token: Present
+2025-12-08T14:17:08.726+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] c.e.d.security.JwtAuthenticationFilter   : Request URI: POST /api/auth/login
+2025-12-08T14:17:08.838+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] c.e.d.security.JwtAuthenticationFilter   : Username from token: GSIadmin
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T14:17:08.849+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] c.e.d.security.JwtAuthenticationFilter   : User authorities: [ROLE_ADMIN]
+2025-12-08T14:17:08.850+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] c.e.d.security.JwtAuthenticationFilter   : Authentication set for user: GSIadmin
+2025-12-08T14:17:08.852+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T14:17:08.987+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-5] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T21:28:59.695+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2025-12-08T21:28:59.758+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2025-12-08T21:28:59.764+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] c.e.d.security.JwtAuthenticationFilter   : JWT Token: Present
+2025-12-08T21:28:59.773+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] c.e.d.security.JwtAuthenticationFilter   : Request URI: POST /api/auth/login
+2025-12-08T21:28:59.842+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] c.e.d.security.JwtAuthenticationFilter   : Username from token: GSIadmin
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T21:29:00.073+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] c.e.d.security.JwtAuthenticationFilter   : User authorities: [ROLE_ADMIN]
+2025-12-08T21:29:00.074+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] c.e.d.security.JwtAuthenticationFilter   : Authentication set for user: GSIadmin
+2025-12-08T21:29:00.076+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T21:29:00.244+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-8] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T21:29:01.993+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2025-12-08T21:29:01.995+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] c.e.d.security.JwtAuthenticationFilter   : JWT Token: Present
+2025-12-08T21:29:01.995+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] c.e.d.security.JwtAuthenticationFilter   : Request URI: POST /api/auth/login
+2025-12-08T21:29:02.011+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] c.e.d.security.JwtAuthenticationFilter   : Username from token: GSIadmin
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T21:29:02.023+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] c.e.d.security.JwtAuthenticationFilter   : User authorities: [ROLE_ADMIN]
+2025-12-08T21:29:02.023+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] c.e.d.security.JwtAuthenticationFilter   : Authentication set for user: GSIadmin
+2025-12-08T21:29:02.024+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-08T21:29:02.161+02:00 DEBUG 2920 --- [demo] [nio-8080-exec-9] o.s.s.a.dao.DaoAuthenticationProvider    : Authenticated user
+Hibernate: select u1_0.id,u1_0.enabled,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2025-12-09T07:52:13.005+02:00  WARN 2920 --- [demo] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5h43m59s361Âµs100ns).

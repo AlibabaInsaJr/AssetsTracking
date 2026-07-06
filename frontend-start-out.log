@@ -1,0 +1,51 @@
+
+> gestao-ativos@0.0.0 start
+> ng serve --port 4200 --host 0.0.0.0
+
+Initial chunk files | Names                          |  Raw size
+styles.css          | styles                         | 192.96 kB | 
+polyfills.js        | polyfills                      |  88.09 kB | 
+main.js             | main                           |  43.54 kB | 
+chunk-2XYGMNC5.js   | -                              |  12.86 kB | 
+chunk-4WXVOEFY.js   | -                              |   1.46 kB | 
+chunk-TERDBYI3.js   | -                              |   1.07 kB | 
+chunk-EYXKS2VW.js   | -                              | 212 bytes | 
+
+                    | Initial total                  | 340.19 kB
+
+Lazy chunk files    | Names                          |  Raw size
+chunk-APP4E4ZT.js   | relatorio-component            |  95.25 kB | 
+chunk-WRBD2V7Z.js   | alocacoes-component            |  94.24 kB | 
+chunk-IFS36NEU.js   | devolucoes-component           |  82.16 kB | 
+chunk-DVS6HGLA.js   | reparacoes-component           |  52.06 kB | 
+chunk-IKX7BCBY.js   | dashboard-component            |  43.89 kB | 
+chunk-HJQIQAK5.js   | detalhes-alocacao-component    |  41.81 kB | 
+chunk-P6NFIIND.js   | detalhes-aquisicao-component   |  38.45 kB | 
+chunk-ZFBHQ6XB.js   | equipamentos-component         |  37.25 kB | 
+chunk-G6YOMAOA.js   | detalhes-devolucao-component   |  37.06 kB | 
+chunk-DRBPRUXF.js   | baixas-component               |  34.40 kB | 
+chunk-IGFAQOGN.js   | aquisicoes-component           |  33.96 kB | 
+chunk-JCTE7OHF.js   | utilizadores-component         |  28.25 kB | 
+chunk-NRB72BQM.js   | login-component                |  28.17 kB | 
+chunk-WQNXLZYS.js   | detalhes-reparacao-component   |  26.45 kB | 
+chunk-KCLBXFII.js   | detalhes-equipamento-component |  26.04 kB | 
+...and 37 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [10.985 seconds]
+
+Watch mode enabled. Watching for file changes...
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://192.168.56.1:4200/
+  ➜  Network: http://192.168.16.1:4200/
+  ➜  Network: http://192.168.11.1:4200/
+  ➜  Network: http://10.10.41.55:4200/
+  ➜  press h + enter to show help
+Initial chunk files | Names                | Raw size
+main.js             | main                 | 43.54 kB | 
+
+Lazy chunk files    | Names                | Raw size
+chunk-SVT3X6OD.js   | reparacoes-component | 52.14 kB | 
+
+Application bundle generation complete. [6.301 seconds]
+
+Page reload sent to client(s).
